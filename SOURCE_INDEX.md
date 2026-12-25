@@ -1,6 +1,6 @@
 # Source Queue Index
 
-Updated: 2026-12-25T13:35:53Z
+Updated: 2026-12-25T19:46:31Z
 
 This is a mechanical index, not an analysis. Sources remain unverified until the hourly ChatGPT research pass reads and evaluates them.
 
